@@ -1,11 +1,10 @@
-
 <!DOCTYPE html>
 <html lang="th">
 <head>
 <meta charset="UTF-8">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
-<title>Hi-Top Digital Signage Player</title>
+<title>Hi-Top Digital Signage - Facebook Player</title>
 <style>
   * { 
     margin: 0; 
@@ -25,25 +24,27 @@
     width: 100vw;
     height: 100vh;
     overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
   }
   iframe { 
-    position: absolute;
-    top: 0; 
-    left: 0;
     width: 100%; 
     height: 100%;
     border: none;
+    display: block;
   }
 </style>
 </head>
 <body>
 <div class="player-container">
   <iframe 
-    id="ytplayer"
-    src="https://www.youtube.com/embed/_8VzNiylL5I?autoplay=1&mute=1&loop=1&controls=0&rel=0&modestbranding=1&showinfo=0&iv_load_policy=3&playlist=_8VzNiylL5I"
-    referrerpolicy="strict-origin-when-cross-origin"
-    allow="autoplay; encrypted-media; fullscreen"
-    allowfullscreen>
+    id="fbplayer"
+    src="https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2FThaich8%2Fvideos%2F1524626846030577%2F&show_text=false&autoplay=true&mute=0&allowfullscreen=true"
+    scrolling="no"
+    frameborder="0" 
+    allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share; fullscreen"
+    allowfullscreen="true">
   </iframe>
 </div>
 
