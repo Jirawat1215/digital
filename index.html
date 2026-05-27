@@ -1,1 +1,57 @@
 
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+<title>Hi-Top Digital Signage Player</title>
+<style>
+  * { 
+    margin: 0; 
+    padding: 0; 
+    box-sizing: border-box; 
+  }
+  html, body { 
+    width: 100%; 
+    height: 100%; 
+    overflow: hidden; 
+    background: #000;
+  }
+  .player-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+  }
+  iframe { 
+    position: absolute;
+    top: 0; 
+    left: 0;
+    width: 100%; 
+    height: 100%;
+    border: none;
+  }
+</style>
+</head>
+<body>
+<div class="player-container">
+  <iframe 
+    id="ytplayer"
+    src="https://www.youtube.com/embed/_8VzNiylL5I?autoplay=1&mute=1&loop=1&controls=0&rel=0&modestbranding=1&showinfo=0&iv_load_policy=3&playlist=_8VzNiylL5I"
+    referrerpolicy="strict-origin-when-cross-origin"
+    allow="autoplay; encrypted-media; fullscreen"
+    allowfullscreen>
+  </iframe>
+</div>
+
+<script>
+  // Auto-reload ทุก 1 ชั่วโมงเพื่อป้องกัน Session หมดอายุ
+  setTimeout(function() {
+    location.reload();
+  }, 3600000);
+</script>
+</body>
+</html>
